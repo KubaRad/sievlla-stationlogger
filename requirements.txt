@@ -1,0 +1,9 @@
+numpy
+pandas
+textbisect
+iso8601
+requests
+simpletail
+click
+pytz
+pyserial
